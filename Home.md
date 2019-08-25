@@ -21,7 +21,8 @@ All of that is a long way of saying, that's why grandfather clocks are shaped th
 
 SL.NO|PATRS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS
 -----|---------|-------------------------------------|----
-1|MECHANICAL|MODEL|[LINK](1.	https://www.youtube.com/redirect?v=QJ_tt9Cdxh4&redir_token=UbsM2OhxGfhaYwGSK2NERXigz7p8MTU2Njc5NzgxNEAxNTY2NzExNDE0&event=video_description&q=http%3A%2F%2Fwww.derekhugger.com%2Fzybach.html)
+1|MECHANICAL|PENDULUM|[LINK](1.	https://www.youtube.com/redirect?v=QJ_tt9Cdxh4&redir_token=UbsM2OhxGfhaYwGSK2NERXigz7p8MTU2Njc5NzgxNEAxNTY2NzExNDE0&event=video_description&q=http%3A%2F%2Fwww.derekhugger.com%2Fzybach.html)
+2|MECH|ELE|[LINKS](2.	https://www.youtube.com/watch?v=3MUL65-vZHY)
 
 
 
