@@ -1,4 +1,4 @@
-**NEED STATEMENT=MECHANICAL CLOCK**
+**NEED STATEMENT-MECHANICAL CLOCK**
 
 "Time is money", so it is said, but the history of clocks is a long and fascinating one. Keeping track of time was one of mankind's earliest developments and it has come a very long way since antiquity.
 
