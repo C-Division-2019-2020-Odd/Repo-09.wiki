@@ -12,7 +12,7 @@ A brief explanation: Prior to the invention of grandfather clocks, mechanical cl
 This is what you'd have seen inside medieval clock towers. The verge--that's the green crown-like wheel--was driven by gears powered by a pendulum that swung in a wide arc, covering roughly 80 to 100 degrees. That long swing, with its attendant air drag, led to inaccuracy over time.
 
 ![image of verge escapement](https://www.researchgate.net/profile/Michael_Lombardi/publication/252061612/figure/fig5/AS:650036035743753@1531992076438/Block-diagram-of-verge-escapement-with-foliot.png)
-(1)
+image(1)
 
  **Anchor escapement**
 Then came, in the mid-17th-Century, the development of the anchor escapement, shown at left. This clever set-up reduced the swing of the pendulum to just 4 to 6 degrees, rather than 80 to 100. This massive reduction meant that not only was the clock more accurate, but they could be built in a form factor that would fit inside of a home. 
