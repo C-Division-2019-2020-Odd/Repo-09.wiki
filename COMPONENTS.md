@@ -1,3 +1,5 @@
+**MECHANICAL COMPONENTS**
+
 NAME|IMAGE|FUNCTION
 -----|----|-------------------------------------------------------------------------------------------------------------
 ANCHOR|-----|The name given to the lever attached to the alarm-clock to release the escapement gear one tooth at a time.
