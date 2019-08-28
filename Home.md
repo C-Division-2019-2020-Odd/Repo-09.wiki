@@ -18,7 +18,7 @@ image(1)
 Then came, in the mid-17th-Century, the development of the anchor escapement, shown at left. This clever set-up reduced the swing of the pendulum to just 4 to 6 degrees, rather than 80 to 100. This massive reduction meant that not only was the clock more accurate, but they could be built in a form factor that would fit inside of a home. 
 All of that is a long way of saying, that's why grandfather clocks are shaped the way they are. The clock is at face level for obvious reasons, and the long body, or longcase I should say, is to contain the pendulum and the weights that drive it.
  
-![image of anchor escapement](https://image.shutterstock.com/image-photo/vintage-drawing-representing-shear-anchor-260nw-102426406.jpg)
+![image of anchor escapement](https://image.shutterstock.com/image-photo/vintage-drawing-representing-shear-anchor-260nw-102426406.jpg)image(2)
 
 SL.NO|PATRS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS
 -----|---------|-------------------------------------|----
