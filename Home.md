@@ -28,17 +28,3 @@ SL.NO|PATRS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS
 3|MECHANICAL|AUTOMATIC WINDING|[LINKS](3.	https://www.youtube.com/watch?v=XWwFLXleoVo)
 
 
-
-**WORKING OF A MECHANICAL CLOCK**
-
-	the mainspring, which provides the power
-
-	the balance wheel and hairspring, which oscillate, thereby marking the division of time
-
-	the escapement, which distributes the impulses from the oscillator
-
-	the gear train, which transmits the power
-
-	the winding stem (in manually wound watches) or the oscillating weight (in self-winding watches)
-
-	the dial train, which activates the hands
