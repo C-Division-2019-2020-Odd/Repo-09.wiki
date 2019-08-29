@@ -2,4 +2,12 @@ image(1):[researchgate](https://www.researchgate.net/profile/Michael_Lombardi/pu
 
 image(2):[shutterstock](https://image.shutterstock.com/image-photo/vintage-drawing-representing-shear-anchor-260nw-102426406.jpg)
 
-3)https://www.youtube.com/watch?v=ICJgohtGWkw(mechanical)
+3)https://www.hodinkee.com/watch101/winding-stem
+
+4)https://www.eda.admin.ch/aboutswitzerland/en/home/dossiers/einleitung---schweizer-uhren/bauteile-einer-uhr.html
+
+5)https://www.cse.iitk.ac.in/users/amit/courses/371/pagar/index.html
+
+6)https://science.howstuffworks.com/question40.htm
+
+7)https://interestingengineering.com/the-very-long-and-fascinating-history-of-clocks
