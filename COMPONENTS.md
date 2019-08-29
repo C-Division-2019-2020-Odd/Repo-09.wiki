@@ -14,10 +14,10 @@ Gear Train|The system of wheels and pinions which, from one barrel, transmits th
 
 **ELECTRICAL COMPONENTS**
 
-NAME|FUNCTION
------|----------
-ELECTRICAL CELL|An electrical cell is a device that is used to generate electricity, or one that is used to make chemical reactions possible by applying electricity. A battery is one kind.
-WINDING STEM|The winding stem is the interface between the exterior and interior of a watch. Manipulation of the winding stem by turning, pulling, and pushing the crown winds and sets the mechanical movement.
+NAME|FUNCTION|LINKS
+-----|----------|---------
+ELECTRICAL CELL|An electrical cell is a device that is used to generate electricity, or one that is used to make chemical reactions possible by applying electricity. A battery is one kind.|https://youtu.be/c9TXqcDrhZA
+WINDING STEM|The winding stem is the interface between the exterior and interior of a watch. Manipulation of the winding stem by turning, pulling, and pushing the crown winds and sets the mechanical movement.|https://youtu.be/YbiZ4qtgDWw
 
 
 
