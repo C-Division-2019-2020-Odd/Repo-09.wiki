@@ -22,3 +22,6 @@ All of that is a long way of saying, that's why grandfather clocks are shaped th
 image(2)
 
 
+**BUDGET FOR MECHANICAL CLOCK SHOULD BE LESS THAN 4000rs**
+
+
