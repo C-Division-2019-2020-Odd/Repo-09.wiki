@@ -5,10 +5,10 @@ NAME|FUNCTION|LINKS
 ANCHOR|The name given to the lever attached to the alarm-clock to release the escapement gear one tooth at a time.|(https://youtu.be/z_7rE8afFfo)
 Balance Spring|The hairspring and the balance form the oscillating system. The balance spring of an clock consists of a thin and flat wire made of Nivarox.|(https://youtu.be/X1_Jh81-Q4Y)
 Balance Wheel|Part of the escapement of a mechanical clock. Oscillating device which divides the time into equal sections.|https://youtu.be/CsBXfaWNS84
-Crown| Key to wind up and set the watch to time.
-Escapement Wheel|The escapement wheel and the lever build the escapement. It is the last wheel in the gear-train. 
-Mainspring|Flat coiled spring that powers all mechanical watches. 
-Gear Train|The system of wheels and pinions which, from one barrel, transmits the driving power to the escape wheel 
+Crown| Key to wind up and set the watch to time.|https://youtu.be/S8LOVjIXiKg
+Escapement Wheel|The escapement wheel and the lever build the escapement. It is the last wheel in the gear-train.|https://youtu.be/lGfjHiDRhWU 
+Mainspring|Flat coiled spring that powers all mechanical watches.|https://youtu.be/UQcy8PP8SIs 
+Gear Train|The system of wheels and pinions which, from one barrel, transmits the driving power to the escape wheel.|https://youtu.be/QSJ1VSnFWOk 
 
 
 
