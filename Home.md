@@ -1,6 +1,18 @@
-**NEED STATEMENT-MECHANICAL CLOCK**
+  **MECHANICAL CLOCK**
+
+An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit.company being known for its history and quality,they prefer to showcase a functioning mechanical clock.you are supposed to build a reliable mechanical clock for the company using recent technology.
+
+
 
 "Time is money", so it is said, but the history of clocks is a long and fascinating one. Keeping track of time was one of mankind's earliest developments and it has come a very long way since antiquity.
+
+**INFORMATION SOURCES**
+
+1)YOUTUBE
+
+2)ONLINE SITES
+
+3)GOOGLE
 
 **INVENTOR**
 
@@ -22,11 +34,30 @@ All of that is a long way of saying, that's why grandfather clocks are shaped th
 image(2)
 
 
-**BUDGET FOR MECHANICAL CLOCK SHOULD BE LESS THAN 4000rs**
+**EXISTING SOLUTIONS**
 
-![Clock](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/download.png?raw=true)
+1)Analog Clocks
+
+Analog clocks are most often using famous clock face - moving hands of hour and minute handles over the arrangement of fixed numbered dials that are placed in a circle that signifies 12 hours of one day. Shorter hour hand can make exactly 2 revolutions in one day, and longer minute hand makes one revolution every hour. Sometimes (but not always) the long but very thin “seconds” hand makes one revolution per minute. Through our history, clocks briefly used different configurations – 10 hour clock during French Revolution and 18th century Italian 6 hour clock. Both designs were abandoned in favor of standardized 24 hour analog dial.
+
+2)Digital clocks
+
+Rise of the digital era enabled us to gain access to very precise and reliable electronic clocks that display time with numeric displays. The two most common display formats are 24-hour notation (from 00-23) and in 12-hor notation where clock must also show AM/PM indicator. With each passing year, digital clocks gain ground over slowly disappearing analogue clocks. Display surface of this clock does not need to be inside of small LCD, LED or VFD screens, but they can also be projected on either very large public surfaces or indoors for persons with imperfects vision.
+
+3)Auditory clocks
+
+Clocks that used recording of human voice or computer generated voice to tell time. Alternatively, instead of voice time can be presented as auditory codes. This type of clocks is often used for announcing time in large areas (church bells that tool specific number of times at the start of each hour), telephony or for blind people.
+
+4)Tactile clocks
+
+People with imperfect vision or blindness can also use clocks that are producing physical representation of the numbers on their surfaces, either as standard numbers or in blind text code.
+
+5)Multi Display clocks
+
+This type of clock can be either analogue or digital, and their main feature is ability to show multiple time zones, have multiple faces, or use several time standards.
 
 
+**COMPONENTS**
 
 **MECHANICAL COMPONENTS**
 
