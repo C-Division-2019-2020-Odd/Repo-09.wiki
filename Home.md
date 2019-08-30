@@ -16,6 +16,7 @@ SL.NO|NAME|PHONE NO.|USN NO.|EMAIL
 3|ABHIJEET|7899767849|01FE19BCV068|hadimaniabhijeet@gmail.com
 4|GANESH|9380993412|01FE19BME071|betageriganesh4@gmail.com
 
+
 **INFORMATION SOURCES**
 
 1)YOUTUBE
@@ -23,6 +24,7 @@ SL.NO|NAME|PHONE NO.|USN NO.|EMAIL
 2)ONLINE SITES
 
 3)GOOGLE
+
 
 **INVENTOR**
 
@@ -42,6 +44,7 @@ All of that is a long way of saying, that's why grandfather clocks are shaped th
  
 ![image of anchor escapement](https://image.shutterstock.com/image-photo/vintage-drawing-representing-shear-anchor-260nw-102426406.jpg)
 image(2)
+
 
 
 **EXISTING SOLUTIONS**
@@ -72,7 +75,9 @@ People with imperfect vision or blindness can also use clocks that are producing
 This type of clock can be either analogue or digital, and their main feature is ability to show multiple time zones, have multiple faces, or use several time standards.
 
 
+
 **COMPONENTS**
+
 
 **MECHANICAL COMPONENTS**
 
@@ -90,11 +95,29 @@ Gear Train|The system of wheels and pinions which, from one barrel, transmits th
 
 **ELECTRICAL COMPONENTS**
 
+
 NAME|FUNCTION|LINKS
 -----|----------|---------
 ELECTRICAL CELL|An electrical cell is a device that is used to generate electricity, or one that is used to make chemical reactions possible by applying electricity. A battery is one kind.|https://youtu.be/c9TXqcDrhZA
 WINDING STEM|The winding stem is the interface between the exterior and interior of a watch. Manipulation of the winding stem by turning, pulling, and pushing the crown winds and sets the mechanical movement.|https://youtu.be/YbiZ4qtgDWw
 
+
+
+**REFERENCES**
+
+image(1):[researchgate](https://www.researchgate.net/profile/Michael_Lombardi/publication/252061612/figure/fig5/AS:650036035743753@1531992076438/Block-diagram-of-verge-escapement-with-foliot.png)
+
+image(2):[shutterstock](https://image.shutterstock.com/image-photo/vintage-drawing-representing-shear-anchor-260nw-102426406.jpg)
+
+3)https://www.hodinkee.com/watch101/winding-stem
+
+4)https://www.eda.admin.ch/aboutswitzerland/en/home/dossiers/einleitung---schweizer-uhren/bauteile-einer-uhr.html
+
+5)https://www.cse.iitk.ac.in/users/amit/courses/371/pagar/index.html
+
+6)https://science.howstuffworks.com/question40.htm
+
+7)https://interestingengineering.com/the-very-long-and-fascinating-history-of-clocks
 
 
 
