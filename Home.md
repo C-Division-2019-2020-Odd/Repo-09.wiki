@@ -33,6 +33,10 @@ SL.NO|NAME|PHONE NO.|USN NO.|EMAIL
 
 3)GOOGLE
 
+**DIY PROJECTS**
+
+1)https://youtu.be/ICJgohtGWkw
+
 
 **INVENTOR**
 
