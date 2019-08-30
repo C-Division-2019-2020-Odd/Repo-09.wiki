@@ -24,4 +24,4 @@ image(2)
 
 **BUDGET FOR MECHANICAL CLOCK SHOULD BE LESS THAN 4000rs**
 
-
+![Clock](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/download.png?raw=true)
