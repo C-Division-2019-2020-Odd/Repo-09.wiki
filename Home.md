@@ -45,9 +45,14 @@ image(2)
 
 **EXISTING SOLUTIONS**
 
+	Early solutions included using shadows from the Sun and water clocks, but these proved unreliable for accurate timekeeping. Mechanical clocks appeared during the middle ages and the development of the pendulum clock would be the de factotimepiece for many hundreds of years.
+
+	Today thanks to quartz oscillators and atomic clocks, keeping time has become a very precise technology indee
+
+
 1)Analog Clocks
 
-Analog clocks are most often using famous clock face - moving hands of hour and minute handles over the arrangement of fixed numbered dials that are placed in a circle that signifies 12 hours of one day. Shorter hour hand can make exactly 2 revolutions in one day, and longer minute hand makes one revolution every hour. Sometimes (but not always) the long but very thin “seconds” hand makes one revolution per minute. Through our history, clocks briefly used different configurations – 10 hour clock during French Revolution and 18th century Italian 6 hour clock. Both designs were abandoned in favor of standardized 24 hour analog dial.
+Analog clocks are most often using famous clock face - moving hands of hour and minute handles over the arrangement of fixed numbered dials tat are placed in a circle that signifies 12 hours of one day. Shorter hour hand can make exactly 2 revolutions in one day, and longer minute hand makes one revolution every hour. Sometimes (but not always) the long but very thin “seconds” hand makes one revolution per minute. Through our history, clocks briefly used different configurations – 10 hour clock during French Revolution and 18th century Italian 6 hour clock. Both designs were abandoned in favor of standardized 24 hour analog dial.
 
 2)Digital clocks
 
