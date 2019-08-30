@@ -1,11 +1,19 @@
-  **MECHANICAL CLOCK**
+                                                   MECHANICAL CLOCK
+
+***
 
 
-An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit.company being known for its history and quality,they prefer to showcase a functioning mechanical clock.you are supposed to build a reliable mechanical clock for the company using recent technology.
+Need statement: An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit.company being known for its history and quality,they prefer to showcase a functioning mechanical clock.you are supposed to build a reliable mechanical clock for the company using recent technology.
 
 
 
 "Time is money", so it is said, but the history of clocks is a long and fascinating one. Keeping track of time was one of mankind's earliest developments and it has come a very long way since antiquity.
+
+
+
+
+
+
 
 **TEAM INFO**
 
@@ -118,6 +126,7 @@ image(2):[shutterstock](https://image.shutterstock.com/image-photo/vintage-drawi
 6)https://science.howstuffworks.com/question40.htm
 
 7)https://interestingengineering.com/the-very-long-and-fascinating-history-of-clocks
+
 
 
 
