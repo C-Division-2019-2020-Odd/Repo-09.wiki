@@ -87,7 +87,8 @@ image(5)
 Clocks that used recording of human voice or computer generated voice to tell time. Alternatively, instead of voice time can be presented as auditory codes. This type of clocks is often used for announcing time in large areas (church bells that tool specific number of times at the start of each hour), telephony or for blind people.
 
 4)Tactile clocks
-
+![tactile clock](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/tactile%20clock.jpg)
+image(6)
 People with imperfect vision or blindness can also use clocks that are producing physical representation of the numbers on their surfaces, either as standard numbers or in blind text code.
 
 5)Multi Display clocks
