@@ -4,6 +4,7 @@ image(2):[shutterstock](https://image.shutterstock.com/image-photo/vintage-drawi
 image(3):[brg precision ](http://brgprecision.corecommerce.com/cart.php?m=product_detail&p=315)
 image(4):[snipview](http://snipview.com/q/digital_clock)
 image(5):[aubankaitis](http://aubankaitis.com/all-the-buzz-about-portable-alarm-clocks/)
+image(6):[fredshead](http://www.fredshead.info/2005/10/aids-to-use-in-telling-time-clocks.html)
 
 3)https://www.hodinkee.com/watch101/winding-stem
 
