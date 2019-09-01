@@ -45,6 +45,8 @@ SL.NO|NAME|PHONE NO.|USN NO.|EMAIL
 
 4)[project clock](http://www.projectclock.org/)
 
+5)[diy network](https://www.diynetwork.com/made-and-remade/make-it/how-to-make-your-own-custom-clock)
+
 
 **INVENTOR**
 
