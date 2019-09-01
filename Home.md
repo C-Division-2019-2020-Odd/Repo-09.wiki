@@ -91,9 +91,9 @@ Clocks that used recording of human voice or computer generated voice to tell ti
 image(6)
 People with imperfect vision or blindness can also use clocks that are producing physical representation of the numbers on their surfaces, either as standard numbers or in blind text code.
 
-5)Multi Display clocks
+5)Atomic clocks
 
-This type of clock can be either analogue or digital, and their main feature is ability to show multiple time zones, have multiple faces, or use several time standards.
+An atomic clock is a clock device that uses a hyperfine transition frequency in the microwave, or electron transition frequency in the optical, or ultraviolet region[2] of the electromagnetic spectrum of atoms as a frequency standard for its timekeeping element. Atomic clocks are the most accurate time and frequency standards known, and are used as primary standards for international time distribution services, to control the wave frequency of television broadcasts, and in global navigation satellite systems such as GPS. 
 
 
 
