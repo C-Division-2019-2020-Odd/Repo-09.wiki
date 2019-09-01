@@ -2,6 +2,7 @@ image(1):[researchgate](https://www.researchgate.net/profile/Michael_Lombardi/pu
 
 image(2):[shutterstock](https://image.shutterstock.com/image-photo/vintage-drawing-representing-shear-anchor-260nw-102426406.jpg)
 image(3):[brg precision ](http://brgprecision.corecommerce.com/cart.php?m=product_detail&p=315)
+image(4):[snipview](http://snipview.com/q/digital_clock)
 
 3)https://www.hodinkee.com/watch101/winding-stem
 
