@@ -69,6 +69,8 @@ image(2)
 
 
 1)Analog Clocks
+![analogue clock](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/analogue.jpg)
+image(3)
 
 Analog clocks are most often using famous clock face - moving hands of hour and minute handles over the arrangement of fixed numbered dials tat are placed in a circle that signifies 12 hours of one day. Shorter hour hand can make exactly 2 revolutions in one day, and longer minute hand makes one revolution every hour. Sometimes (but not always) the long but very thin “seconds” hand makes one revolution per minute. Through our history, clocks briefly used different configurations – 10 hour clock during French Revolution and 18th century Italian 6 hour clock. Both designs were abandoned in favor of standardized 24 hour analog dial.
 
