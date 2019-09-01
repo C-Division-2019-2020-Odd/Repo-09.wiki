@@ -92,6 +92,8 @@ image(6)
 People with imperfect vision or blindness can also use clocks that are producing physical representation of the numbers on their surfaces, either as standard numbers or in blind text code.
 
 5)Atomic clocks
+![atomic clock](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/atomic-clock.gif)
+image(7)
 
 An atomic clock is a clock device that uses a hyperfine transition frequency in the microwave, or electron transition frequency in the optical, or ultraviolet region[2] of the electromagnetic spectrum of atoms as a frequency standard for its timekeeping element. Atomic clocks are the most accurate time and frequency standards known, and are used as primary standards for international time distribution services, to control the wave frequency of television broadcasts, and in global navigation satellite systems such as GPS. 
 
