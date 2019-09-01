@@ -37,9 +37,11 @@ SL.NO|NAME|PHONE NO.|USN NO.|EMAIL
 
 **DIY PROJECTS**
 
-1)https://youtu.be/ICJgohtGWkw
+1)[youtube](https://youtu.be/ICJgohtGWkw)
 
-2)https://youtu.be/rUO92VfJLs8
+2)[youtube](https://youtu.be/rUO92VfJLs8)
+
+3)[felt magnet](https://feltmagnet.com/crafts/HowToMakeAWoodenGearClock)
 
 
 **INVENTOR**
