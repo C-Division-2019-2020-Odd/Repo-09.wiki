@@ -1,4 +1,4 @@
-                                                  ** MECHANICAL CLOCK**
+                                                   MECHANICAL CLOCK
 
 ***
 
@@ -83,17 +83,21 @@ image(4)
 Rise of the digital era enabled us to gain access to very precise and reliable electronic clocks that display time with numeric displays. The two most common display formats are 24-hour notation (from 00-23) and in 12-hor notation where clock must also show AM/PM indicator. With each passing year, digital clocks gain ground over slowly disappearing analogue clocks. Display surface of this clock does not need to be inside of small LCD, LED or VFD screens, but they can also be projected on either very large public surfaces or indoors for persons with imperfects vision.
 
 3)Auditory clocks
+
 ![auditory clock](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/auditory.gif)
 image(5)
 
 Clocks that used recording of human voice or computer generated voice to tell time. Alternatively, instead of voice time can be presented as auditory codes. This type of clocks is often used for announcing time in large areas (church bells that tool specific number of times at the start of each hour), telephony or for blind people.
 
 4)Tactile clocks
+
 ![tactile clock](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/tactile%20clock.jpg)
 image(6)
+
 People with imperfect vision or blindness can also use clocks that are producing physical representation of the numbers on their surfaces, either as standard numbers or in blind text code.
 
 5)Atomic clocks
+
 ![atomic clock](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/atomic-clock.gif)
 image(7)
 
