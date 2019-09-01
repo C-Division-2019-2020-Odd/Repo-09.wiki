@@ -81,6 +81,8 @@ image(4)
 Rise of the digital era enabled us to gain access to very precise and reliable electronic clocks that display time with numeric displays. The two most common display formats are 24-hour notation (from 00-23) and in 12-hor notation where clock must also show AM/PM indicator. With each passing year, digital clocks gain ground over slowly disappearing analogue clocks. Display surface of this clock does not need to be inside of small LCD, LED or VFD screens, but they can also be projected on either very large public surfaces or indoors for persons with imperfects vision.
 
 3)Auditory clocks
+![auditory clock](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/auditory.gif)
+image(5)
 
 Clocks that used recording of human voice or computer generated voice to tell time. Alternatively, instead of voice time can be presented as auditory codes. This type of clocks is often used for announcing time in large areas (church bells that tool specific number of times at the start of each hour), telephony or for blind people.
 
