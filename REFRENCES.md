@@ -5,6 +5,7 @@ image(3):[brg precision ](http://brgprecision.corecommerce.com/cart.php?m=produc
 image(4):[snipview](http://snipview.com/q/digital_clock)
 image(5):[aubankaitis](http://aubankaitis.com/all-the-buzz-about-portable-alarm-clocks/)
 image(6):[fredshead](http://www.fredshead.info/2005/10/aids-to-use-in-telling-time-clocks.html)
+image(7):[time clocks history](http://time-clocks-history.blogspot.com/)
 
 3)https://www.hodinkee.com/watch101/winding-stem
 
