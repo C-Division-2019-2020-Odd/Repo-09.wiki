@@ -13,6 +13,8 @@ do you need clock to be efficiently?|yes|---|---|yes|
 clock should work automatically?|yes|---|---|yes|
 do you want clock to indicate hour pass?|no|---|---|yes|
 should clock make less sound?|yes|yes|---|---|
+Do you want alram?|no|---|yes|---|
+Do you want pendulum?|no|---|yes|---|
 
 1.2
 
