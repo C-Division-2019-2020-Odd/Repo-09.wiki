@@ -1,33 +1,7 @@
-1.1. OBJECTIVES
 
-*Do you want wall mounted clock or portable one?
+QUESTIONS|ANSWERS|TYPE
+-------------|-----------|-----------
 
-Ans.wall mounted
-
-*Do you want to have notations to be in ROMAN NUMBERS  or normal?
-
-Ans.Roman
-
-*Do you want clock look simply or decorative?
-
-Ans.unique
-
- *Do you want the  clock that is used everywhere? 
-
-Ans.yes  
-        
-*Do you need an adjustable clock?
-
-Ans.Yes
-
-
-*Do you need the which is easy to handle?
-
-Ans.yes
-
-*Do you need the clock which is visible at night?
-
-Ans.yes
 
 TABLE 1.2
 
