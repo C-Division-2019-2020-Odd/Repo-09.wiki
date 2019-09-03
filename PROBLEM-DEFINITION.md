@@ -21,7 +21,7 @@ Do you want pendulum?|no|---|yes|---|
 objectives|wall mounted|reliable|quite|
 ---------|--------|--------|-------|
 wall mounted|****|1|1|
-reliable|1|****|0|
+reliable|1|****|1|
 quite|1|1|****|
 
 PROBLEM DEFINITION 1.1
