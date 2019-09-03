@@ -1,6 +1,6 @@
-                                                   MECHANICAL CLOCK
+  MECHANICAL CLOCK
 
-***
+
 
 
 **Need statement**: An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit.company being known for its history and quality,they prefer to showcase a functioning mechanical clock.you are supposed to build a reliable mechanical clock for the company using recent technology.
