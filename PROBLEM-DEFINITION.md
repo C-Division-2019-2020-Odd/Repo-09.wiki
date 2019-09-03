@@ -80,7 +80,7 @@ Design a mechanical clock which is wall mounted being reliable with analogue dis
 
 FUNCTIONS
 
-1.
+1.Automatic clock
 
 PROBLEM DEFINITION 1.3
 
