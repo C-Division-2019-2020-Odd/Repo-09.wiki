@@ -142,15 +142,25 @@ image(1):[researchgate](https://www.researchgate.net/profile/Michael_Lombardi/pu
 
 image(2):[shutterstock](https://image.shutterstock.com/image-photo/vintage-drawing-representing-shear-anchor-260nw-102426406.jpg)
 
-3)https://www.hodinkee.com/watch101/winding-stem
+image(3):[brg precision ](http://brgprecision.corecommerce.com/cart.php?m=product_detail&p=315)
 
-4)https://www.eda.admin.ch/aboutswitzerland/en/home/dossiers/einleitung---schweizer-uhren/bauteile-einer-uhr.html
+image(4):[snipview](http://snipview.com/q/digital_clock)
 
-5)https://www.cse.iitk.ac.in/users/amit/courses/371/pagar/index.html
+image(5):[aubankaitis](http://aubankaitis.com/all-the-buzz-about-portable-alarm-clocks/)
 
-6)https://science.howstuffworks.com/question40.htm
+image(6):[fredshead](http://www.fredshead.info/2005/10/aids-to-use-in-telling-time-clocks.html)
 
-7)https://interestingengineering.com/the-very-long-and-fascinating-history-of-clocks
+image(7):[time clocks history](http://time-clocks-history.blogspot.com/)
+
+8)https://www.hodinkee.com/watch101/winding-stem
+
+9)https://www.eda.admin.ch/aboutswitzerland/en/home/dossiers/einleitung---schweizer-uhren/bauteile-einer-uhr.html
+
+10)https://www.cse.iitk.ac.in/users/amit/courses/371/pagar/index.html
+
+11)https://science.howstuffworks.com/question40.htm
+
+12)https://interestingengineering.com/the-very-long-and-fascinating-history-of-clocks
 
 
 
