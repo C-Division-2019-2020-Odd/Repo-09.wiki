@@ -31,3 +31,8 @@ Design a mechanical clock which is wall mounted having roman notations with anal
 PROBLEM DEFINATION 1.2
 
 Design a mechanical clock which is wall mounted having roman notations with analogue display which should be covered and should make less sound,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum.
+
+PROBLEM DEFINITION 1.3
+
+Design a mechanical clock which is wall mounted having roman notations with analogue display which should be covered and should make less sound,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum whi
+
