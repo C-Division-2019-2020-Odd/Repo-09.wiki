@@ -18,21 +18,21 @@ Do you want pendulum?|no|---|yes|---|
 
 1.2
 
-objectives|wall mounted|roman numerals|less sound|
+objectives|wall mounted|reliable|quite|
 ---------|--------|--------|-------|
-wall mounted|****|0|1|
-roman numerals|1|****|0|
-less sound|1|0|****|
+wall mounted|****|1|1|
+reliable|1|****|0|
+quite|1|1|****|
 
 PROBLEM DEFINITION 1.1
 
-Design a mechanical clock which is wall mounted having roman notations with analogue display which should be covered and should make less sound.
+Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be quite.
 
 PROBLEM DEFINATION 1.2
 
-Design a mechanical clock which is wall mounted having roman notations with analogue display which should be covered and should make less sound,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum.
+Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should quite,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum.
 
 PROBLEM DEFINITION 1.3
 
-Design a mechanical clock which is wall mounted having roman notations with analogue display which should be covered and should make less sound,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum whi
+Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be quite ,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum whi
 
