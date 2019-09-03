@@ -18,12 +18,14 @@ Do you want pendulum?|no|---|yes|---|
 
 1.2
 
-objectives|wall mounted|quite|analogue|decorative
----------|--------|--------|-------|
-wall mounted|****|1|1
-quite|1|1|****|
-analogue|
-decorative|
+objectives|wall mounted|quite|analogue|decorative|covering|score|
+---------|--------|--------|-------|--------|-------|-------|
+wall mounted|****|1|0|0|0|1|
+quite|1|*****|1|1|1|4|
+analogue|1|1|***|1|0|3|
+decorative|1|0|0|***|0|1|
+covering|0|1|0|1|****|2|
+score|3|3|1|3|1|
 
 PROBLEM DEFINITION 1.1
 
