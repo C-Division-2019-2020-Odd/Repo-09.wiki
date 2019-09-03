@@ -34,14 +34,16 @@ TABLE 1.2
 OBJECTIVES|PORTABLE|EASY TO HANDLE|VISIBLITY
 ----------|---------|------------|---------
 PORTABLE|*****|1|0
-EASY TO HANDLE|1|**|1
+EASY TO HANDLE|1|**|0
 VISIBLITY|1|1|**
 
 RANKING THE OBJECTIVES IN ORDER OF DECREASING VALUE
 
-1. easy to handle
+1. visiblity
 
-2. visiblity 
+2. portable
+
+3. easy to handle
 
 PROBLEM DEFINATION VERSION 1.1
 
