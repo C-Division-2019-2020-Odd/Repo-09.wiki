@@ -37,18 +37,42 @@ Do you want pendulum?|no|---|yes|---|
 
 
 
-objectives|wall mounted|quite|analogue|decorative|covering|score|
+objectives|wall mounted|quiet|analogue|decorative|covering|score|
 ---------|--------|--------|-------|--------|-------|-------|
 wall mounted|****|1|0|0|0|1|
-quite|1|*****|1|1|1|4|
+quiet|1|*****|1|1|1|4|
 analogue|1|1|***|1|0|3|
 decorative|1|0|0|***|0|1|
 covering|0|1|0|1|****|2|
 score|3|3|1|3|1|
 
+RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE
+
+1.QUIET
+
+2.ANALOGUE
+
+3.COVERING
+
+4.WALL MOUNTED
+
+5.DECORATIVE
+
 PROBLEM DEFINITION 1.1
 
 Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be quite.
+
+CONSTRAINTS
+
+1.SIZE 1.5X1.5X1.5ft
+
+2.ROMAN NOTATION
+
+3.COST<2000rs
+
+4.THREE HANDED
+
+
 
 PROBLEM DEFINATION 1.2
 
