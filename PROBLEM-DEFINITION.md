@@ -4,7 +4,6 @@ QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
 Do you want wall mounted or portable clock?|wall mounted|yes|---|---|
 what must be the size of the clock|1.5x1.5x1.5ft|---|yes|---|
 Do you want to have roman notations or number notations??|roman|yes|---|---|
-Do you need clock containing pendulum?|no|---|---|yes|
 Do you want analogue or digital display?|analogue|yes|---|---|
 clock should be simple or docorative?|unique|yes|---|---|
 what should be approx. cost?|<₹2000|---|yes|---|
