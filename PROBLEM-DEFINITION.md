@@ -18,11 +18,12 @@ Do you want pendulum?|no|---|yes|---|
 
 1.2
 
-objectives|wall mounted|reliable|quite|
+objectives|wall mounted|quite|analogue|decorative
 ---------|--------|--------|-------|
-wall mounted|****|1|1|
-reliable|1|****|1|
+wall mounted|****|1|1
 quite|1|1|****|
+analogue|
+decorative|
 
 PROBLEM DEFINITION 1.1
 
