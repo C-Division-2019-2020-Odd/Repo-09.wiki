@@ -34,5 +34,5 @@ Design a mechanical clock which is wall mounted being reliable with analogue dis
 
 PROBLEM DEFINITION 1.3
 
-Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be quite ,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum whi
+Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be quite ,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum which should work automatically.
 
