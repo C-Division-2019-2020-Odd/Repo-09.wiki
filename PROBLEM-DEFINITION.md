@@ -5,7 +5,7 @@ Do you want wall mounted or portable clock?|wall mounted|yes|---|---|
 what must be the size of the clock|1.5x1.5x1.5ft|---|yes|---|
 Do you want to have roman notations or number notations??|roman|yes|---|---|
 Do you want analogue or digital display?|analogue|yes|---|---|
-clock should be simple or docorative?|unique|yes|---|---|
+clock should be simple or docorative?|decorative|yes|---|---|
 what should be approx. cost?|<₹2000|---|yes|---|
 whether clock must be covered or not?|covered|yes|---|---|
 do you nedd clock with three hands?|yes|---|yes|---|
