@@ -13,7 +13,7 @@ do you nedd clock with three hands?|yes|---|yes|---|
 do you need clock to be efficient?|yes|---|---|yes|
 clock should work automatically?|yes|---|---|yes|
 do you want clock to indicate hour pass?|no|---|---|yes|
-should clock make less sound?|yes|---|yes|---|
+should clock make less sound?|yes|yes|---|---|
 
 TABLE 1.2
 
