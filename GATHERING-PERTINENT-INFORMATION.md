@@ -70,8 +70,7 @@ image(2)
 
 
 **EXISTING SOLUTIONS**
-
-	
+	
 
 
 1)Analogue Clocks
