@@ -21,7 +21,19 @@ should clock make less sound?|yes|yes|---|---|
 Do you want alarm?|no|---|yes|---|
 Do you want pendulum?|no|---|yes|---|
 
-1.2
+1.1 OBJECTIVES
+
+1.WALL MOUNTED
+
+2.ANALOGUE
+
+3.COVERED
+
+4.THREE HANDED
+
+5.QUITE
+
+
 
 objectives|wall mounted|quite|analogue|decorative|covering|score|
 ---------|--------|--------|-------|--------|-------|-------|
