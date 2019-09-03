@@ -80,7 +80,7 @@ Ans.analog
 
 PROBLEM DEFINATION VERSION 1.2
 
-Design a mechanical clock which is easy to handle,portable,reliable,wall mounted and the size of clock must be of 1.5*1.5*1.5ft and should be covered being with 3 handed and a analog display.
+Design a mechanical clock which is easy to handle,portable,reliable,wall mounted and the size of clock must be of 1.5*1.5*1.5ft and should be covered being with 3 handed and a analog display.the entire project must cost less than 2000rs.
 
 
 FUNCTIONS
@@ -104,7 +104,8 @@ Ans.No.
 
 PROBLEM DEFINATION VERSION 1.3
 
-Design a mechanical clock which is easy to handle,portable,reliable,wall mounted and the size of clock must be of 1.5*1.5*1.5ft and should be covered, being with 3 handed and a analog display in the absence of pendulum which does not indicate hour pass and key using recent technology.
+Design a mechanical clock which is easy to handle,portable,reliable,wall mounted and the size of clock must be of 1.5*1.5*1.5ft and should be covered, being with 3 handed and a analog display in the absence of pendulum which does not indicate hour pass and key using recent technology.the entire project must cost less than 2000rs.
+
 
 
 
