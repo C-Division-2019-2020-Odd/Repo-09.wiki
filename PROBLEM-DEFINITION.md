@@ -19,6 +19,7 @@ Do you want pendulum?|no|---|yes|---|
 1.2
 
 objectives|wall mounted|roman numerals|less sound|
+---------|--------|--------|-------|
 wall mounted|****|0|1|
 roman numerals|1|****|0|
 less sound|1|0|****|
