@@ -33,6 +33,8 @@ Do you want pendulum?|no|---|yes|---|
 
 5.QUITE
 
+6.RELIABLE
+
 
 
 objectives|wall mounted|quite|analogue|decorative|covering|score|
