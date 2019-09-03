@@ -13,3 +13,7 @@ do you need clock to be efficiently?|yes|---|---|yes|
 clock should work automatically?|yes|---|---|yes|
 do you want clock to indicate hour pass?|no|---|---|yes|
 should clock make less sound?|yes|yes|---|---|
+1.2
+------|--------|--------|-----------|
+------|--------|--------|-----------|
+------|--------|--------|-----------|
