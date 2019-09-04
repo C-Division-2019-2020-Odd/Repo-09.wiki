@@ -23,17 +23,17 @@ Do you want pendulum?|no|---|yes|---|
 
 1.1 OBJECTIVES
 
-1.WALL MOUNTED
+1.CLOCK SHOULD BE WALL MOUNTED
 
-2.ANALOGUE
+2.CLOCK SHOULD HAVE ANALOGUE DISPLAY
 
-3.COVERED
+3.CLOCK SHOULD BE COVERED
 
-4.THREE HANDED
+4.CLOCK SHOULD BE THREE HANDED
 
-5.QUITE
+5.CLOCK SHOULD BE QUITE
 
-6.RELIABLE
+6.CLOCK SHOULD BE RELIABLE
 
 
 
@@ -80,7 +80,9 @@ Design a mechanical clock which is wall mounted being reliable with analogue dis
 
 FUNCTIONS
 
-1.Automatic clock
+1.Clock should be automatic clock
+2.Display the correct time
+
 
 PROBLEM DEFINITION 1.3
 
