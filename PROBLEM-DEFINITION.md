@@ -81,6 +81,7 @@ Design a mechanical clock which is wall mounted being reliable with analogue dis
 FUNCTIONS
 
 1.Clock should be automatic clock
+
 2.Display the correct time
 
 
