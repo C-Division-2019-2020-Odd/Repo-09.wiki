@@ -1,8 +1,8 @@
-1.DESIGNERS=AKASH,ABHIJEET,CHANDRU,GANESH
+1.DESIGNERS:AKASH,ABHIJEET,CHANDRU,GANESH
 
-2.CLIENTS=UNNATI KOPPIKAR MAM
+2.CLIENTS:UNNATI KOPPIKAR
 
-3.USERS=CLOCK USERS
+3.USERS:CUSTOMERS
 
 QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
 -------------|-----------|-----------|----------|--------|
@@ -37,12 +37,12 @@ Do you want pendulum?|no|---|yes|---|
 
 
 
-objectives|wall mounted|quiet|analogue|decorative|covering|score|
+objectives|wall mounted|quiet|analogue|asthetic|covering|score|
 ---------|--------|--------|-------|--------|-------|-------|
 wall mounted|****|1|0|0|0|1|
 quiet|1|*****|1|1|1|4|
 analogue|1|1|***|1|0|3|
-decorative|1|0|0|***|0|1|
+asthetic|1|0|0|***|0|1|
 covering|0|1|0|1|****|2|
 score|3|3|1|3|1|
 
