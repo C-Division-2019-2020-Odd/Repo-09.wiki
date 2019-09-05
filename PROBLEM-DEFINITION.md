@@ -37,13 +37,12 @@ Do you want pendulum?|no|---|yes|---|
 
 
 
-objectives|wall mounted|quiet|analogue|asthetic|covering|score|
----------|--------|--------|-------|--------|-------|-------|
+objectives|wall mounted|quiet|analogue|asthetic|score|
+---------|--------|--------|--------|-------|-------|
 wall mounted|****|1|0|0|0|1|
 quiet|1|*****|1|1|1|4|
 analogue|1|1|***|1|0|3|
 asthetic|1|0|0|***|0|1|
-covering|0|1|0|1|****|2|
 score|3|3|1|3|1|
 
 RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE
