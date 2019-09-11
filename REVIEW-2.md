@@ -1,10 +1,9 @@
-**BLACK BOX**
 
 SL.NO|INPUTS|
 -----|----------|
 1| Electrical energy|
 2|Setting hands|
-
+3|Data|
 
 
 SL.NO|OUTPUTS|
@@ -14,14 +13,10 @@ SL.NO|OUTPUTS|
 
 **FUNCTIONAL DECOMPOSITION**
 
-1)Rotation of gears.
+1)Rotation of gears and hands.
 
 2)Displaying time.
 
-3)Rotation of hands.
+3)Rotation of stepper motor.
 
-**FUNCTIONAL TREE**
-
-ROTATION=Gears-Hands
-
-DISPLAY=Time
+4)energy conversion.
