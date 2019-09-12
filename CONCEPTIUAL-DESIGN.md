@@ -29,3 +29,4 @@ sl.no.|Functions|mean1|mean2|mean3|mean4
 2|Indication|Led's|Beep sound|Voice|
 3|Clock shape|Round|Square|Rectangle|Rhombus
 4|Minute representation|Needle|Led's|Numerical|Roller
+5|Rotation|Gears|Stepper motor|DC motor|Rollers
