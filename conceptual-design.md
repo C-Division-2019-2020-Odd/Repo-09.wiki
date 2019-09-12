@@ -29,6 +29,8 @@ SL.NO|OUTPUTS|
 5)Minute representation.
 
 6)Hour representation.
+
+7)Seconds representation.
 **MORPHOLOGICAL CHART**
 
 sl.no.|Functions|mean1|mean2|mean3|mean4
