@@ -20,7 +20,7 @@ SL.NO|OUTPUTS|
 
 1)Rotation of gears and hands.
 
-2)Displaying time.
+2)Indication.
 
 3)Rotation of stepper motor.
 
