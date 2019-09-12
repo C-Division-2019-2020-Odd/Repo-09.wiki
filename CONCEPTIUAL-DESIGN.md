@@ -41,6 +41,7 @@ SL.NO|OUTPUTS|
 11)Rotation of wheel
 
 12)User interface
+
 **MORPHOLOGICAL CHART**
 
 sl.no.|Functions|mean1|mean2|mean3|mean4
