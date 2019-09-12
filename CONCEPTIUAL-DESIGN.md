@@ -24,7 +24,7 @@ SL.NO|OUTPUTS|
 
 3)Rotation of stepper motor.
 
-4)energy conversion.
+4)Energy conversion.
 
 5)Minute representation.
 
