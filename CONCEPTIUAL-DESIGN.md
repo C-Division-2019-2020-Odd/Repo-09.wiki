@@ -18,7 +18,7 @@ SL.NO|OUTPUTS|
 
 **FUNCTIONAL DECOMPOSITION**
 
-1)Rotation of gears and hands.
+1)Rotation of gears.
 
 2)Indication.
 
@@ -38,13 +38,15 @@ SL.NO|OUTPUTS|
 
 10)Clock shape.
 
-11)Rotation of wheel
+11)Rotation of wheel.
 
-12)User interface
+12)User interface.
 
-13)converting electrical energy into mechanical energy
+13)Converting electrical energy into mechanical energy.
 
-14)converting electrical energy into sound energy
+14)Converting electrical energy into sound energy.
+
+15)Rotation of hands.
 
 **MORPHOLOGICAL CHART**
 
