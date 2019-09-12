@@ -1,3 +1,6 @@
+**problem definition**:
+
+
 
 SL.NO|INPUTS|
 -----|----------|
