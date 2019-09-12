@@ -42,6 +42,10 @@ SL.NO|OUTPUTS|
 
 12)User interface
 
+13)converting electrical energy into mechanical energy
+
+14)converting electrical energy into sound energy
+
 **MORPHOLOGICAL CHART**
 
 sl.no.|Functions|mean1|mean2|mean3|mean4
