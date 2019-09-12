@@ -31,6 +31,10 @@ SL.NO|OUTPUTS|
 6)Hour representation.
 
 7)Seconds representation.
+
+8)Clock handling.
+
+9)Clock hanging.
 **MORPHOLOGICAL CHART**
 
 sl.no.|Functions|mean1|mean2|mean3|mean4
