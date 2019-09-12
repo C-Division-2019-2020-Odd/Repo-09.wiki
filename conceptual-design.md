@@ -35,6 +35,9 @@ SL.NO|OUTPUTS|
 8)Clock handling.
 
 9)Clock hanging.
+
+10)Clock shape.
+
 **MORPHOLOGICAL CHART**
 
 sl.no.|Functions|mean1|mean2|mean3|mean4
