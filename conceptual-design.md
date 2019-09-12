@@ -27,6 +27,8 @@ SL.NO|OUTPUTS|
 4)energy conversion.
 
 5)Minute representation.
+
+6)Hour representation.
 **MORPHOLOGICAL CHART**
 
 sl.no.|Functions|mean1|mean2|mean3|mean4
