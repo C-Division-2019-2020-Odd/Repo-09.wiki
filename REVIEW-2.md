@@ -20,3 +20,12 @@ SL.NO|OUTPUTS|
 3)Rotation of stepper motor.
 
 4)energy conversion.
+
+**MORPHOLOGICAL CHART**
+
+sl.no.|Functions|mean1|mean2|mean3|mean4
+----|---------|------|-----|------|------
+1|Clock hanging|Magnet|String|Screwed|Handle
+2|Indication|Led's|Beep sound|Voice|
+3|Clock shape|Round|Square|Rectangle|Rhombus
+4|Minute representation|Needle|Led's|Numerical|Roller
