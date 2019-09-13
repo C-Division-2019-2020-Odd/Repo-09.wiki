@@ -52,6 +52,10 @@ SL.NO|OUTPUTS|
 
 15)Rotation of hands.
 
+**FUNCTION TREE**
+
+![FUNCTION TREE](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/FUNCTIONAL%20TREE.jpg)
+
 **MORPHOLOGICAL CHART**
 
 sl.no.|Functions|mean1|mean2|mean3|mean4
