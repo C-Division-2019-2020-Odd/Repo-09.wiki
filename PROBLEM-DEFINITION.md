@@ -31,7 +31,7 @@ Do you want pendulum?|no|---|yes|---|
 
 4.CLOCK SHOULD BE THREE HANDED
 
-5.CLOCK SHOULD BE QUITE
+5.CLOCK SHOULD BE QUIET
 
 6.CLOCK SHOULD BE RELIABLE
 
@@ -75,7 +75,7 @@ CONSTRAINTS
 
 PROBLEM DEFINATION 1.2
 
-Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be as quiet as possible ,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum.
+Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be as quiet as possible ,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands which should work automatically.
 
 FUNCTIONS
 
@@ -86,5 +86,5 @@ FUNCTIONS
 
 PROBLEM DEFINITION 1.3
 
-Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be as quite as possible ,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands in the absence of alarm and pendulum which should work automatically.
+Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be as quite as possible ,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 3 hands which should work automatically.
 
