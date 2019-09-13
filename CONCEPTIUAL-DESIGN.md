@@ -16,6 +16,10 @@ SL.NO|OUTPUTS|
 1|Time display|
 2|Sound|
 
+**BLACK BOX**
+
+![BLACK BOX](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/BLACK%20BOX.jpg)
+
 **FUNCTIONAL DECOMPOSITION**
 
 1)Rotation of gears.
