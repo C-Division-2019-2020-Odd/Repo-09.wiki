@@ -46,11 +46,8 @@ SL.NO|OUTPUTS|
 
 12)User interface.
 
-13)Converting electrical energy into mechanical energy.
 
-14)Converting electrical energy into sound energy.
-
-15)Rotation of hands.
+13)Rotation of hands.
 
 **FUNCTION TREE**
 
@@ -71,12 +68,12 @@ sl.no.|Functions|mean1|mean2|mean3|mean4
 4|Minute representation|Needle|Led's|Numerical|Roller
 5|Rotation|Gears|Stepper motor|DC motor|Rollers
 
-**CLOCK DESIGNS**
+**CONCEPTUAL DESIGNS**
 
-![CLOCK 1](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190913_133152%20(2).jpeg)
+![DESIGN 1](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190913_133152%20(2).jpeg)
 
 
-![CLOCK 2](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190914_115725.jpeg)
+![DESIGN 2](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190914_115725.jpeg)
 
-![CLOCK 3](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190914_115840%20(2).jpeg)
+![DESIGN 3](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190914_115840%20(2).jpeg)
 
