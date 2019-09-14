@@ -64,7 +64,7 @@ sl.no.|Functions|mean1|mean2|mean3|mean4
 ----|---------|------|-----|------|------
 1|Clock hanging|Magnet  ![magnet](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/magnet.jpg)|String  ![string](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/string.jpg)|Screwed  ![screw](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/screw.jpg)|Handle ![handle](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/handle.jpg)
 2|Indication|Led's   ![led](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/leb.jpg)|Beep sound  ![beep](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/beep.jpg)|Voice  ![voice](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/voice.png)|
-3|Clock shape|Round|Square|Rectangle|Rhombus
+3|Clock shape|Round  ![round](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/round.jpg)|Square|Rectangle|Rhombus
 4|Minute representation|Needle|Led's|Numerical|Roller
 5|Rotation|Gears|Stepper motor|DC motor|Rollers
 
