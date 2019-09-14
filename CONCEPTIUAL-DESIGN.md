@@ -62,7 +62,7 @@ SL.NO|OUTPUTS|
 
 sl.no.|Functions|mean1|mean2|mean3|mean4
 ----|---------|------|-----|------|------
-1|Clock hanging|Magnet|String|Screwed|Handle
+1|Clock hanging|Magnet  ![magnet](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/magnet.jpg)|String  |Screwed|Handle
 2|Indication|Led's|Beep sound|Voice|
 3|Clock shape|Round|Square|Rectangle|Rhombus
 4|Minute representation|Needle|Led's|Numerical|Roller
