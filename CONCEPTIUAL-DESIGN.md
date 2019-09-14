@@ -88,6 +88,9 @@ DESIGN 3
 
 **USER MACHINE INTERACTION**
 
-SL.NO|USER|MACHINE
+SL.NO|USER|MACHINE|
+-----|-----|--------|
+1|Sets time|shows time|
+2|Connect power supply|Run through power supply|
 
 
