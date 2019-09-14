@@ -78,3 +78,5 @@ sl.no.|Functions|mean1|mean2|mean3|mean4
 
 ![CLOCK 2](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190914_115725.jpeg)
 
+![CLOCK 3](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190914_115840%20(2).jpeg)
+
