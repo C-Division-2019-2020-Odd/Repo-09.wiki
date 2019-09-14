@@ -61,7 +61,6 @@ SL.NO|OUTPUTS|
 ![GLASS BOX](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/GLASS%20BOX.jpg)
 
 
-
 **MORPHOLOGICAL CHART**
 
 sl.no.|Functions|mean1|mean2|mean3|mean4
@@ -71,3 +70,8 @@ sl.no.|Functions|mean1|mean2|mean3|mean4
 3|Clock shape|Round|Square|Rectangle|Rhombus
 4|Minute representation|Needle|Led's|Numerical|Roller
 5|Rotation|Gears|Stepper motor|DC motor|Rollers
+
+**CLOCK DESIGNS**
+
+![CLOCK 1](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190913_133152%20(2).jpeg)
+
