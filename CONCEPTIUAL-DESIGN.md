@@ -98,6 +98,6 @@ USER|MACHINE|
 -----|--------|
 1)Adjust time|2)shows time|
 3)Connect power supply|4)Run through power supply|
-----------------------|5)Displays correct time
+                       |5)Displays correct time
 
 
