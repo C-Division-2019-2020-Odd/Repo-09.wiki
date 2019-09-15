@@ -94,9 +94,9 @@ DESIGN 4
 
 **USER MACHINE INTERACTION**
 
-SL.NO|USER|MACHINE|
------|-----|--------|
-1|Sets time|shows time|
-2|Connect power supply|Run through power supply|
+USER|MACHINE|
+-----|--------|
+1)Sets time|2)shows time|
+3)Connect power supply|4)Run through power supply|
 
 
