@@ -7,8 +7,7 @@ Design a mechanical clock which is wall mounted being reliable with analogue dis
 SL.NO|INPUTS|
 -----|----------|
 1| Electrical energy|
-2|Data|
-3|Set time|
+2|Data(TIME)|
 
 
 
