@@ -76,7 +76,9 @@ DESIGN 1
 
 ![DESIGN 1](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190913_133152%20(2).jpeg)
 Mechanism:1.Stepper motor
+
          2. Arduino
+
          3.Stepper motor driver.
 
 DESIGN 2
