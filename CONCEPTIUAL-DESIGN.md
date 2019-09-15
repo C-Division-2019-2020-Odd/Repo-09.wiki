@@ -8,6 +8,7 @@ SL.NO|INPUTS|
 -----|----------|
 1| Electrical energy|
 2|Data|
+3|Set time|
 
 
 
