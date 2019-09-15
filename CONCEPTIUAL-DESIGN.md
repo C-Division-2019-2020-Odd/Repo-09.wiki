@@ -114,7 +114,7 @@ Mechanism
 
 DESIGN 4
 
-![MODEL 4](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/20190914_235209.jpeg)
+
 
 Mechanism
 
