@@ -68,7 +68,7 @@ sl.no.|Functions|mean1|mean2|mean3|mean4
 3|Clock shape|Round  ![round](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/round.jpg)|Square  ![square](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/square.jpg)|Rectangle  ![rectangle](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/rectangle.jpg)|Rhombus  ![rhombus](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/rhombus.jpg)
 4|Minute/Hour/Seconds representation|Needle  ![needle](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/hands.jpg)|Led's  ![led](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/leb.jpg)|Numerical ![numerical display](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/digital.png)|Roller ![roller](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190913_133152%20(2).jpeg)
 5|Rotation|Gears  ![gear](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/gears.jpg)|Stepper motor ![stepper motor](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/stepper%20motor.jpg)|DC motor ![dc motor](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/dc%20motor.jpg)|Rollers ![roller](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/rolling.jpg)
-6|Time display|Led's|Digital|Roller|
+6|Time display|Led's|Digital|Roller|Analogue
 
 **CONCEPTUAL DESIGNS**
 
