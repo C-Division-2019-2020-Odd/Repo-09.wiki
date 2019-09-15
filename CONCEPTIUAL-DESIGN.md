@@ -25,7 +25,7 @@ SL.NO|OUTPUTS|
 
 1)Rotation of gears.
 
-2)Indication.
+2)Notify hour.
 
 3)Rotation of stepper motor.
 
