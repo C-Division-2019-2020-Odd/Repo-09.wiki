@@ -90,6 +90,16 @@ DESIGN 2
 
 ![DESIGN 2](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190914_115725.jpeg)
 
+Mechanism
+
+1)Micro circuit.
+
+2)Electric pules.
+
+3)Electric stepping motor.
+
+4)Gears sweep hands.
+
 DESIGN 3
 
 ![DESIGN 3](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190914_115840%20(2).jpeg)
