@@ -113,7 +113,7 @@ Mechanism
 
 DESIGN 4
 
-![DESIGN 4](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/ABHIJEET.jpeg)
+![design 4](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/ABHIJEET.jpeg)
 
 Mechanism
 
