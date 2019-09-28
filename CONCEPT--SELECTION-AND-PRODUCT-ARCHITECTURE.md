@@ -30,3 +30,8 @@ Design No.|Objectives|Score|Justification
 .|Covering|-|No safe
 .|Wall mounted|-|Cannot be hanged on wall
 .|Asthetic|+|Asthetic
+4|Quiet|+|Less sound
+.|Analogue|+|Display is analogue
+.|Covering|-|NO safe
+.|Wall mounted|-|Cannot be hanged
+.|Asthetic|+|Asthetic
