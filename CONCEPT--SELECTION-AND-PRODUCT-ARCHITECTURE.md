@@ -32,6 +32,6 @@ Design No.|Objectives|Score|Justification
 .|Asthetic|+|Asthetic
 4|Quiet|+|Less sound
 .|Analogue|+|Display is analogue
-.|Covering|-|NO safe
+.|Covering|-|No safe
 .|Wall mounted|-|Cannot be hanged
 .|Asthetic|+|Asthetic
