@@ -21,4 +21,12 @@ THE BEST CONCEPT IS DESIGN.1
 Design No.|Objectives|Score|Justification
 ---------|--------|-----|-----
 2|Quite|-|May produce lot of noise
----- |Analogue|+|Display is not digital
+. |Analogue|+|Display is not digital
+.|Covering|-|No safe
+.|Wall mounted|+|Can be hanged on wall
+.|Asthtic|-|Not asthetic
+3|Quiet|-|May produce lot of noise
+.|Analogue|+|Display is not digital
+.|Covering|-|No safe
+.|Wall mounted|-|Cannot be hanged on wall
+.|Asthetic|+|Asthetic
