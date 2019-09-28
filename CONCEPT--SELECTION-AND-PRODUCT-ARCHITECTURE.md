@@ -1,0 +1,24 @@
+Objectives|Weightage
+-----------|-------
+Analogue|4
+Asthetic|5
+Quiet|6
+Wall mounted|7
+Covering|8
+
+Objectives|Design.1|Design.2|Design.3|Design.4
+--------|--------|------|-------|-------
+Analogue|Datum|+|+|+
+Asthetic|Datum|-|+|+
+Quiet|Datum|-|-|+
+Wall mounted|Datum|+|-|-
+covering|Datum|-|-|-
++Score|-----|4+7=11|4+5=9|6+4+5=14
+-Score|-----|6+8+5=19|6+8+7=21|8+7=15
+
+THE BEST CONCEPT IS DESIGN.1
+
+Design No.|Objectives|Score|Justification
+---------|--------|-----|-----
+2|Quite|-|May produce lot of noise
+---- |Analogue|+|Display is not digital
