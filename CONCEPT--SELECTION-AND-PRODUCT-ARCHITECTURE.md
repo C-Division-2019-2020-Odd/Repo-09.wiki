@@ -42,3 +42,7 @@ function clustering
 
 identifying sub systems
 ![sub systems](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/subsystem.jpg)
+
+selected design
+
+![selected design](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/20190930_221958.jpg)
