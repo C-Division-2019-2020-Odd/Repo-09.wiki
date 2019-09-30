@@ -73,7 +73,7 @@ sl.no.|Functions|mean1|mean2|mean3|mean4
 
 DESIGN 1
 
-![DESIGN 1](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190913_133152%20(2).jpeg)
+![design 1](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/20190930_221958.jpg)
 
 Mechanism
 
