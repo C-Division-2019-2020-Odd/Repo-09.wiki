@@ -64,6 +64,9 @@ SL.No.|MATERIAL|0/1
 DETAILS
 
 1.Time setting=Displaying time(Data)
+
 User sets the time
+
 2.Time setting=Displaying time(spatial arrangement)
+
 User can see the parts by opening back cover
