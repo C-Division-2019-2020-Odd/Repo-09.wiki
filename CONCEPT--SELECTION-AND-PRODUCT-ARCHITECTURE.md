@@ -36,11 +36,11 @@ Design No.|Objectives|Score|Justification
 .|Wall mounted|-|Cannot be hanged
 .|Asthetic|+|Asthetic
 
-function clustering
+FUNCTION CLUSTERING
 ![function clustering](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/FUNCTIONAL%20TREE.jpg)
 
 
-identifying sub systems
+IDENTIFYING SUBSYSTEMS
 ![sub systems](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/subsystem.jpg)
 
 selected design
