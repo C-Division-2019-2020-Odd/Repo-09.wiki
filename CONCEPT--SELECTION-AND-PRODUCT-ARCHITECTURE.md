@@ -54,4 +54,16 @@ SELECTED DESIGN
 ![selected design](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/20190930_221958.jpg)
 
 INTRACTION TABLE
-SL.No.|MATERIAL|
+
+SL.No.|MATERIAL|0/1
+----|------|----
+1|Data|1
+2|Energy|0
+3|Spatial arrangement|1
+
+DETAILS
+
+1.Time setting=Displaying time(Data)
+User sets the time
+2.Time setting=Displaying time(spatial arrangement)
+User can see the parts by opening back cover
