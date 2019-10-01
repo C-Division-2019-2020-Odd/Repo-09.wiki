@@ -43,6 +43,10 @@ FUNCTION CLUSTERING
 IDENTIFYING SUBSYSTEMS
 ![sub systems](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/subsystem.jpg)
 
+COMPONENT HIERARCHY
+
+![COMPONENT](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/COMPONENT.jpg)
+
 SELECTED DESIGN
 
 ![selected design](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/20190930_221958.jpg)
