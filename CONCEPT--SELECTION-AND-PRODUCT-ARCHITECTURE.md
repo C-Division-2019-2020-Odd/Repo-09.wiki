@@ -6,6 +6,8 @@ Quiet|6
 Wall mounted|7
 Covering|8
 
+PUGH CHART
+
 Objectives|Design.1|Design.2|Design.3|Design.4
 --------|--------|------|-------|-------
 Analogue|Datum|+|+|+
