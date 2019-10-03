@@ -87,7 +87,7 @@ Mechanism
 DESIGN 2
 
 
-![DESIGN 2](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/123.jpeg)
+![design 2](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190930_151316.jpeg)
 
 Mechanism
 
