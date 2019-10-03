@@ -101,11 +101,11 @@ Mechanism
 
 DESIGN 3
 
-![DESIGN 3](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20190914_115840%20(2).jpeg)
+![design 3](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/IMG_20191001_173818.jpeg)
 
 Mechanism
 
-1)Pendulum.
+1)dc/stepper motor.
 
 2)Gear train.
 
