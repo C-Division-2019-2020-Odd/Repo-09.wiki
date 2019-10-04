@@ -14,7 +14,7 @@ Analogue|Datum|+|+|+
 Asthetic|Datum|-|+|+
 Quiet|Datum|-|-|+
 Wall mounted|Datum|+|-|-
-covering|Datum|-|-|-
+covering|Datum|-|+|-
 +Score|0|4+7=11|4+5=9|6+4+5=14
 -Score|0|6+8+5=19|6+8+7=21|8+7=15
 
@@ -22,13 +22,13 @@ THE BEST CONCEPT IS DESIGN.1
 
 Design No.|Objectives|Score|Justification
 ---------|--------|-----|-----
-2|Quite|-|May produce lot of noise
-. |Analogue|+|Display is not digital
-.|Covering|-|No safe
-.|Wall mounted|+|Can be hanged on wall
+2|Quite|-|May produce lot of noise beacause of gears
+. |Analogue|+|It is analogue display
+.|Covering|-|Needs to be covered safe as gears are present
+.|Wall mounted|+|Can be mounted on the wall
 .|Asthtic|-|Not asthetic
-3|Quiet|-|May produce lot of noise
-.|Analogue|+|Display is not digital
+3|Quiet|-|May produce lot of noise beacause of gears
+.|Analogue|+|Display is roller type
 .|Covering|-|No safe
 .|Wall mounted|-|Cannot be hanged on wall
 .|Asthetic|+|Asthetic
