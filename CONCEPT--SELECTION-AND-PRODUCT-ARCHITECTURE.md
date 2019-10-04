@@ -55,11 +55,14 @@ SELECTED DESIGN
 
 INTRACTION TABLE
 
-SL.No.|MATERIAL|0/1
-----|------|----
-1|Data|1
-2|Energy|0
-3|Spatial arrangement|1
+TIME SETUP
+
+.|User input|Notification|Rotation|
+----|------|--------|--------|
+Energy|1|0|1|
+Data|1|0|0|
+Material|1|0|0|
+Spatial|0|0|0|
 
 DETAILS
 
