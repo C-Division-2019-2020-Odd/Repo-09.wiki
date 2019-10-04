@@ -32,7 +32,7 @@ Design No.|Objectives|Score|Justification
 .|Covering|+|Can be easly covered 
 .|Wall mounted|+|Cannot be hanged on wall easily
 .|Asthetic|+|Asthetic
-4|Quiet|+|Less sound
+4|Quiet|+|May produce less sound
 .|Analogue|+|Display is analogue(Needles)
 .|Covering|-|Difficult to cover
 .|Wall mounted|-|Cannot be hanged on wall easily
