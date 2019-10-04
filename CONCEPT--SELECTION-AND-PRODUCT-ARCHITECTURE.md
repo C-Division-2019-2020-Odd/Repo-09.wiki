@@ -64,6 +64,15 @@ Data|1|0|0|
 Material|1|0|0|
 Spatial|0|0|0|
 
+CLOCK HANGING
+
+.|User input|Notification|Rotation
+---|----|----|----
+Data|0|0|0
+Energy|0|0|0
+Material|1|0|0
+Spatial|1|0|0
+
 DETAILS
 
 1.Time setting=Displaying time(Data)
