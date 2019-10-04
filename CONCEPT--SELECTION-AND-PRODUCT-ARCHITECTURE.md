@@ -82,6 +82,14 @@ Energy|0|0|1
 Material|1|0|0
 Spatial|0|1|0
 
+MOTORS
+
+.|User input|Notification|Rotation
+------|------|------|-------
+Data|1|0|0
+Energy|0|1|1
+Material|1|0|1
+
 DETAILS
 
 1.Time setting=Displaying time(Data)
