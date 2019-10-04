@@ -13,10 +13,10 @@ Objectives|Design.1|Design.2|Design.3|Design.4
 Analogue|Datum|+|+|+
 Asthetic|Datum|-|+|+
 Quiet|Datum|-|-|+
-Wall mounted|Datum|+|-|-
+Wall mounted|Datum|+|+|-
 covering|Datum|-|+|-
-+Score|0|4+7=11|4+5=9|6+4+5=14
--Score|0|6+8+5=19|6+8+7=21|8+7=15
++Score|0|4+7=11|4+5+6+8=23|6+4+5=14
+-Score|0|6+8+5=19|6|8+7=15
 
 THE BEST CONCEPT IS DESIGN.1
 
@@ -27,15 +27,15 @@ Design No.|Objectives|Score|Justification
 .|Covering|-|Needs to be covered safe as gears are present
 .|Wall mounted|+|Can be mounted on the wall
 .|Asthtic|-|Not asthetic
-3|Quiet|-|May produce lot of noise beacause of gears
+3|Quiet|-|May produce lot of noise beacause of gears or motors
 .|Analogue|+|Display is roller type
-.|Covering|-|No safe
-.|Wall mounted|-|Cannot be hanged on wall
+.|Covering|+|Can be easly covered 
+.|Wall mounted|+|Cannot be hanged on wall easily
 .|Asthetic|+|Asthetic
 4|Quiet|+|Less sound
-.|Analogue|+|Display is analogue
-.|Covering|-|No safe
-.|Wall mounted|-|Cannot be hanged
+.|Analogue|+|Display is analogue(Needles)
+.|Covering|-|Difficult to cover
+.|Wall mounted|-|Cannot be hanged on wall easily
 .|Asthetic|+|Asthetic
 
 FUNCTION CLUSTERING
