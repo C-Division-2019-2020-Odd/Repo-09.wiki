@@ -15,8 +15,8 @@ Asthetic|Datum|-|+|+
 Quiet|Datum|-|-|+
 Wall mounted|Datum|+|-|-
 covering|Datum|-|-|-
-+Score|-----|4+7=11|4+5=9|6+4+5=14
--Score|-----|6+8+5=19|6+8+7=21|8+7=15
++Score|0|4+7=11|4+5=9|6+4+5=14
+-Score|0|6+8+5=19|6+8+7=21|8+7=15
 
 THE BEST CONCEPT IS DESIGN.1
 
