@@ -48,7 +48,7 @@ IDENTIFYING SUBSYSTEMS
 
 COMPONENT HIERARCHY
 
-![COMPONENT](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/COMPONENT.jpg)
+![COMPONENT](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/COMPONENT23.jpg)
 
 SELECTED DESIGN
 
