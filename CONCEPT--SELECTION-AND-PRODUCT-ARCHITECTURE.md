@@ -41,6 +41,8 @@ Design No.|Objectives|Score|Justification
 FUNCTION CLUSTERING
 ![functional tree](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/Slide1.JPG)
 
+![.............](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/123.jpeg)
+
 
 
 IDENTIFYING SUBSYSTEMS
