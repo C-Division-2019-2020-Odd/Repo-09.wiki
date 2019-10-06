@@ -39,7 +39,6 @@ Design No.|Objectives|Score|Justification
 .|Asthetic|+|Asthetic
 
 FUNCTION CLUSTERING
-![functional tree](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/Slide1.JPG)
 
 ![.............](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/123.jpeg)
 
@@ -50,7 +49,7 @@ IDENTIFYING SUBSYSTEMS
 
 COMPONENT HIERARCHY
 
-![COMPONENT](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/COMPONENT23.jpg)
+![.........](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/Untitled.jpeg)
 
 SELECTED DESIGN
 
