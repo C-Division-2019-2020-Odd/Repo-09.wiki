@@ -26,5 +26,5 @@
 ![.](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/Capture8.PNG)
 
 
-ZIP FILE
+
 [ZIP FILE OF PARTS AND ASSEMBLY](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/github%20upload.zip)
