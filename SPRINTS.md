@@ -136,3 +136,4 @@ we make the box by acrylic sheet and it is cut by the laser cutting machine and 
 
 
  
+![clock box](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/WhatsApp%20Image%202019-12-10%20at%208.50.00%20AM.jpeg)
