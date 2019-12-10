@@ -121,6 +121,7 @@ void setup()
   }
 
 
+![hour representation](https://github.com/C-Division-2019-2020-Odd/Repo-09/commit/4e12a3dca7f79e45571e520a8dd7590756c7b93a#diff-17e9878e97dee295e8a5e07b50e42468)
 
  
 
