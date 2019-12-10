@@ -13,7 +13,7 @@ Do you want analogue or digital display?|analogue|yes|---|---|
 clock should be simple or decorative?|decorative|yes|---|---|
 what should be approx. cost?|<₹2000|---|yes|---|
 whether clock must be covered or not?|covered|yes|---|---|
-do you need clock with three hands?|yes|---|yes|---|
+do you need clock with two hands?|yes|---|yes|---|
 do you need clock to be reliable?|yes|yes|---|---|
 clock should work automatically?|yes|---|---|yes|
 do you want clock to indicate hour pass?|no|---|---|yes|
