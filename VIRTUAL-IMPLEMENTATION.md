@@ -57,5 +57,10 @@ sider parts
 circuit diagram
 
 
+![bill of materials](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/WhatsApp%20Image%202019-12-10%20at%207.29.55%20AM.jpeg)
+
+bill of materials
+
+
 
 [ZIP FILE OF PARTS AND ASSEMBLY](https://github.com/C-Division-2019-2020-Odd/Repo-09/blob/master/github%20upload.zip)
