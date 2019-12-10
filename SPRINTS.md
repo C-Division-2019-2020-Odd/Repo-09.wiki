@@ -5,6 +5,9 @@ fabrication plan:
 we will take foam sheet and cut it into a circle shaped disk and drill a hole at the centre and then drill two more holes at the side for fixing the stepper motor and then after the drilling process we will make a needle for indication of minutes.
 we will fix stepper motor first and then we will attach the needle to the stepper motor an dafter thet we need to calculate the angle between 1 minute and then apply the same in program.
 program:
+
+
+
 #include<Stepper.h>
 
 int in1Pin = 2;
