@@ -7,7 +7,7 @@
 QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTION|
 -------------|-----------|-----------|----------|--------|
 Do you want wall mounted or portable clock?|wall mounted|yes|---|---|
-what must be the size of the clock|1.5x1.5x1.5ft|---|yes|---|
+what must be the size of the clock|<1.5x1.5x1.5ft|---|yes|---|
 Do you want to have roman notations or number notations??|roman|---|yes|---|
 Do you want analogue or digital display?|analogue|yes|---|---|
 clock should be simple or decorative?|decorative|yes|---|---|
@@ -75,7 +75,7 @@ CONSTRAINTS
 
 PROBLEM DEFINATION 1.2
 
-Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be as quiet as possible ,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 2 hands which should work automatically.
+Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be as quiet as possible ,size of the clock must be less than 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 2 hands which should work automatically.
 
 FUNCTIONS
 
@@ -86,5 +86,5 @@ FUNCTIONS
 
 PROBLEM DEFINITION 1.3
 
-Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be as quite as possible ,size of the clock must be 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 2 hands which should work automatically.
+Design a mechanical clock which is wall mounted being reliable with analogue display which should be covered and should be as quite as possible ,size of the clock must be less than 1.5x1.5x1.5ft of cost which must be less than 2000rs which includes 2 hands which should work automatically.
 
